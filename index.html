@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IPREVEN | Plataforma de Capacitación SSOMA - Cursos de Alto Riesgo</title>
+  <meta name="description"
+    content="IPREVEN: Plataforma líder en capacitación SSOMA. Cursos interactivos de alto riesgo con certificación. Trabajo en altura, espacios confinados, riesgo eléctrico y más.">
+  <meta name="keywords"
+    content="SSOMA, seguridad industrial, capacitación, alto riesgo, trabajo en altura, espacios confinados, IPREVEN">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://www.paypal.com/sdk/js?client-id=BAAscuOr1HTwwY5TS7wEYe9RXygIeg6n9Jvxrj75DruUOwkUzhRYrp_znlYiXHYId6iAw7ptIiZr-KToWk&components=hosted-buttons&disable-funding=venmo&currency=USD"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- ===================== PRELOADER ===================== -->
+  <div id="preloader" class="preloader">
+    <div class="preloader-content">
+      <div class="preloader-logo">
+        <div class="shield-icon">
+          <i class="fas fa-shield-alt"></i>
+        </div>
+        <span class="preloader-brand">IPREVEN</span>
+      </div>
+      <div class="preloader-bar">
+        <div class="preloader-bar-fill"></div>
+      </div>
+      <p class="preloader-text">Cargando plataforma de capacitación...</p>
+    </div>
+  </div>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav id="navbar" class="navbar">
+    <div class="container navbar-content">
+      <a href="#" class="navbar-logo" onclick="navigateTo('home')">
+        <div class="logo-icon"><i class="fas fa-shield-alt"></i></div>
+        <span class="logo-text">IPREVEN</span>
+      </a>
+      <ul class="navbar-links" id="navLinks">
+        <li><a href="#" onclick="navigateTo('home')" class="nav-link active" data-section="home">Inicio</a></li>
+        <li><a href="#" onclick="navigateTo('courses')" class="nav-link" data-section="courses">Cursos</a></li>
+        <li><a href="#benefits" class="nav-link">Beneficios</a></li>
+        <li><a href="#faq" class="nav-link">FAQ</a></li>
+        <li><a href="#contact" class="nav-link">Contacto</a></li>
+      </ul>
+      <button class="navbar-cta" onclick="navigateTo('courses')">
+        <i class="fas fa-graduation-cap"></i> Ver Cursos
+      </button>
+      <button class="navbar-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===================== MAIN CONTENT ===================== -->
+  <main id="mainContent">
+
+    <!-- ============ HOME VIEW ============ -->
+    <section id="view-home" class="view active">
+
+      <!-- HERO -->
+      <section class="hero" id="hero">
+        <div class="hero-bg">
+          <div class="hero-particles" id="heroParticles"></div>
+          <div class="hero-overlay"></div>
+        </div>
+        <div class="container hero-content">
+          <div class="hero-badge">
+            <i class="fas fa-certificate"></i> Plataforma de Capacitación SSOMA
+          </div>
+          <h1 class="hero-title">
+            Capacitación de <span class="text-gradient">Alto Nivel</span> en Seguridad y Prevención de Riesgos
+          </h1>
+          <p class="hero-subtitle">
+            Formación especializada en trabajos de alto riesgo con certificación inmediata.
+            Accede a cursos interactivos, evaluaciones en línea y certificados digitales.
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-primary btn-lg" onclick="navigateTo('courses')">
+              <i class="fas fa-play-circle"></i> Explorar Cursos
+            </button>
+            <a href="#benefits" class="btn btn-outline btn-lg">
+              <i class="fas fa-info-circle"></i> Conocer Más
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <span class="hero-stat-number" data-count="15">0</span>
+              <span class="hero-stat-label">Cursos Disponibles</span>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat-number" data-count="5000">0</span>
+              <span class="hero-stat-label">Capacitados</span>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat-number" data-count="98">0</span>
+              <span class="hero-stat-label">% Satisfacción</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-scroll-indicator">
+          <div class="scroll-mouse">
+            <div class="scroll-wheel"></div>
+          </div>
+          <span>Desplázate hacia abajo</span>
+        </div>
+      </section>
+
+      <!-- BENEFITS -->
+      <section class="section benefits" id="benefits">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-badge"><i class="fas fa-star"></i> Ventajas</span>
+            <h2 class="section-title">¿Por qué capacitarse con <span class="text-gradient">IPREVEN</span>?</h2>
+            <p class="section-subtitle">Ofrecemos la mejor experiencia de aprendizaje en seguridad industrial y
+              prevención de riesgos</p>
+          </div>
+          <div class="benefits-grid">
+            <div class="benefit-card" data-aos="fade-up">
+              <div class="benefit-icon"><i class="fas fa-laptop-code"></i></div>
+              <h3>100% Online e Interactivo</h3>
+              <p>Accede desde cualquier dispositivo, a cualquier hora. Contenido interactivo con presentaciones visuales
+                de alto nivel.</p>
+            </div>
+            <div class="benefit-card" data-aos="fade-up" data-delay="100">
+              <div class="benefit-icon"><i class="fas fa-certificate"></i></div>
+              <h3>Certificación Inmediata</h3>
+              <p>Obtén tu certificado digital al aprobar la evaluación. Descarga tu PDF con diseño corporativo al
+                instante.</p>
+            </div>
+            <div class="benefit-card" data-aos="fade-up" data-delay="200">
+              <div class="benefit-icon"><i class="fas fa-unlock-alt"></i></div>
+              <h3>Acceso Libre</h3>
+              <p>No necesitas crear cuenta ni registrarte. Ingresa, estudia, aprueba y certifícate de forma directa.</p>
+            </div>
+            <div class="benefit-card" data-aos="fade-up" data-delay="300">
+              <div class="benefit-icon"><i class="fas fa-hard-hat"></i></div>
+              <h3>Contenido Especializado</h3>
+              <p>Cursos diseñados por expertos en SSOMA y trabajos de alto riesgo, con normativa vigente.</p>
+            </div>
+            <div class="benefit-card" data-aos="fade-up" data-delay="400">
+              <div class="benefit-icon"><i class="fas fa-tasks"></i></div>
+              <h3>Evaluación en Línea</h3>
+              <p>Exámenes tipo opción múltiple con resultado inmediato. Conoce tu puntaje al instante.</p>
+            </div>
+            <div class="benefit-card" data-aos="fade-up" data-delay="500">
+              <div class="benefit-icon"><i class="fas fa-mobile-alt"></i></div>
+              <h3>Responsive y Moderno</h3>
+              <p>Plataforma adaptada a celulares, tablets y computadoras con la mejor experiencia de usuario.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FEATURED COURSES -->
+      <section class="section featured-courses" id="featuredCourses">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-badge"><i class="fas fa-fire"></i> Destacados</span>
+            <h2 class="section-title">Cursos <span class="text-gradient">Más Populares</span></h2>
+            <p class="section-subtitle">Comienza tu capacitación con nuestros cursos más demandados en seguridad de alto
+              riesgo</p>
+          </div>
+          <div class="featured-grid" id="featuredGrid">
+            <!-- Populated by JS -->
+          </div>
+          <div class="text-center mt-4">
+            <button class="btn btn-primary btn-lg" onclick="navigateTo('courses')">
+              <i class="fas fa-th-large"></i> Ver Todos los Cursos
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- WHY CHOOSE US -->
+      <section class="section why-us" id="whyUs">
+        <div class="container">
+          <div class="why-us-grid">
+            <div class="why-us-content">
+              <span class="section-badge"><i class="fas fa-award"></i> IPREVEN</span>
+              <h2 class="section-title text-left">Líderes en Formación de <span class="text-gradient">Seguridad
+                  Industrial</span></h2>
+              <p class="why-us-text">IPREVEN es una empresa especializada en capacitación y formación en Seguridad,
+                Salud Ocupacional, Medio Ambiente (SSOMA) y trabajos de alto riesgo. Contamos con instructores
+                certificados y contenido actualizado conforme a la normativa vigente.</p>
+              <div class="why-us-features">
+                <div class="why-us-feature">
+                  <i class="fas fa-check-circle"></i>
+                  <span>Instructores certificados y especializados</span>
+                </div>
+                <div class="why-us-feature">
+                  <i class="fas fa-check-circle"></i>
+                  <span>Contenido actualizado con normativa vigente</span>
+                </div>
+                <div class="why-us-feature">
+                  <i class="fas fa-check-circle"></i>
+                  <span>Metodología interactiva y visual</span>
+                </div>
+                <div class="why-us-feature">
+                  <i class="fas fa-check-circle"></i>
+                  <span>Certificados con validez institucional</span>
+                </div>
+                <div class="why-us-feature">
+                  <i class="fas fa-check-circle"></i>
+                  <span>Más de 5,000 profesionales capacitados</span>
+                </div>
+                <div class="why-us-feature">
+                  <i class="fas fa-check-circle"></i>
+                  <span>Plataforma disponible 24/7</span>
+                </div>
+              </div>
+            </div>
+            <div class="why-us-visual">
+              <div class="why-us-card-stack">
+                <div class="why-us-card">
+                  <div class="why-us-card-icon"><i class="fas fa-shield-alt"></i></div>
+                  <h4>Seguridad Garantizada</h4>
+                  <p>Contenido validado por expertos en SSOMA</p>
+                </div>
+                <div class="why-us-card">
+                  <div class="why-us-card-icon"><i class="fas fa-trophy"></i></div>
+                  <h4>Excelencia Académica</h4>
+                  <p>98% de satisfacción en nuestros egresados</p>
+                </div>
+                <div class="why-us-card">
+                  <div class="why-us-card-icon"><i class="fas fa-globe-americas"></i></div>
+                  <h4>Alcance Internacional</h4>
+                  <p>Capacitación para empresas en toda la región</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TESTIMONIALS -->
+      <section class="section testimonials" id="testimonials">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-badge"><i class="fas fa-quote-left"></i> Testimonios</span>
+            <h2 class="section-title">Lo que dicen nuestros <span class="text-gradient">Capacitados</span></h2>
+            <p class="section-subtitle">Miles de profesionales confían en IPREVEN para su formación en seguridad</p>
+          </div>
+          <div class="testimonials-grid">
+            <div class="testimonial-card">
+              <div class="testimonial-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <p class="testimonial-text">"La capacitación en Trabajo en Altura fue excelente. El contenido interactivo
+                hizo que el aprendizaje fuera dinámico y muy claro. Obtuve mi certificado al instante."</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar"><i class="fas fa-user-circle"></i></div>
+                <div>
+                  <h4>Carlos Mendoza</h4>
+                  <span>Supervisor de Seguridad - Minera del Sur</span>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="testimonial-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <p class="testimonial-text">"El curso de Espacios Confinados fue muy completo. Las presentaciones son muy
+                visuales y el examen evalúa exactamente lo que necesitas saber. Muy recomendado."</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar"><i class="fas fa-user-circle"></i></div>
+                <div>
+                  <h4>Ana Patricia Rivas</h4>
+                  <span>Ingeniera SSOMA - Constructora Pacífico</span>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="testimonial-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+              </div>
+              <p class="testimonial-text">"Excelente plataforma. Pude capacitarme desde mi celular sin necesidad de
+                crear cuenta. El certificado tiene un diseño muy profesional. Ideal para empresas."</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar"><i class="fas fa-user-circle"></i></div>
+                <div>
+                  <h4>Roberto Huamán</h4>
+                  <span>Jefe de Operaciones - Energía Total SAC</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TRUST INDICATORS -->
+      <section class="section trust-section">
+        <div class="container">
+          <div class="trust-grid">
+            <div class="trust-item">
+              <div class="trust-icon"><i class="fas fa-shield-alt"></i></div>
+              <h3>Pago Seguro</h3>
+              <p>Transacciones protegidas con encriptación</p>
+            </div>
+            <div class="trust-item">
+              <div class="trust-icon"><i class="fas fa-file-pdf"></i></div>
+              <h3>Certificado Digital</h3>
+              <p>PDF descargable con código único</p>
+            </div>
+            <div class="trust-item">
+              <div class="trust-icon"><i class="fas fa-headset"></i></div>
+              <h3>Soporte 24/7</h3>
+              <p>Asistencia por WhatsApp y correo</p>
+            </div>
+            <div class="trust-item">
+              <div class="trust-icon"><i class="fas fa-redo-alt"></i></div>
+              <h3>Garantía</h3>
+              <p>Reintenta la evaluación si no apruebas</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section faq-section" id="faq">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-badge"><i class="fas fa-question-circle"></i> FAQ</span>
+            <h2 class="section-title">Preguntas <span class="text-gradient">Frecuentes</span></h2>
+            <p class="section-subtitle">Resolvemos tus dudas sobre nuestra plataforma de capacitación</p>
+          </div>
+          <div class="faq-list">
+            <div class="faq-item">
+              <button class="faq-question" onclick="toggleFaq(this)">
+                <span>¿Necesito crear una cuenta para acceder a los cursos?</span>
+                <i class="fas fa-chevron-down"></i>
+              </button>
+              <div class="faq-answer">
+                <p>No. Nuestra plataforma es de acceso libre. Puedes ingresar, estudiar el contenido del curso y
+                  realizar la evaluación sin necesidad de registro. Solo te pediremos tus datos antes del examen para
+                  generar tu certificado.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" onclick="toggleFaq(this)">
+                <span>¿Cómo obtengo mi certificado?</span>
+                <i class="fas fa-chevron-down"></i>
+              </button>
+              <div class="faq-answer">
+                <p>Debes completar todo el contenido del curso, aprobar la evaluación con un puntaje mínimo del 70%, y
+                  luego realizar el pago correspondiente. Una vez confirmado el pago, tu certificado PDF se generará y
+                  descargará automáticamente.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" onclick="toggleFaq(this)">
+                <span>¿Qué puntaje necesito para aprobar?</span>
+                <i class="fas fa-chevron-down"></i>
+              </button>
+              <div class="faq-answer">
+                <p>Para aprobar necesitas obtener un puntaje mínimo del 70% (14 de 20 puntos). Si no apruebas, puedes
+                  volver a estudiar el contenido y reintentar la evaluación.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" onclick="toggleFaq(this)">
+                <span>¿Los certificados tienen validez?</span>
+                <i class="fas fa-chevron-down"></i>
+              </button>
+              <div class="faq-answer">
+                <p>Sí. Los certificados emitidos por IPREVEN cuentan con un código único de verificación y están
+                  avalados por nuestra institución. Son válidos para presentar ante tu empleador como evidencia de
+                  capacitación en temas SSOMA.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" onclick="toggleFaq(this)">
+                <span>¿Puedo estudiar desde mi celular?</span>
+                <i class="fas fa-chevron-down"></i>
+              </button>
+              <div class="faq-answer">
+                <p>¡Por supuesto! Nuestra plataforma es 100% responsive y está optimizada para celulares, tablets y
+                  computadoras. Puedes estudiar desde cualquier dispositivo con conexión a internet.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" onclick="toggleFaq(this)">
+                <span>¿Qué métodos de pago aceptan?</span>
+                <i class="fas fa-chevron-down"></i>
+              </button>
+              <div class="faq-answer">
+                <p>Aceptamos pagos con tarjeta Visa, MasterCard y PayPal. Todos los pagos se procesan de forma segura
+                  con encriptación de datos.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA SECTION -->
+      <section class="section cta-section">
+        <div class="container">
+          <div class="cta-content">
+            <h2>¿Listo para capacitarte en seguridad?</h2>
+            <p>Accede ahora a nuestra plataforma y comienza tu formación en SSOMA. Sin registro, sin complicaciones.</p>
+            <button class="btn btn-primary btn-lg" onclick="navigateTo('courses')">
+              <i class="fas fa-rocket"></i> Comenzar Ahora
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT / FOOTER -->
+      <footer class="footer" id="contact">
+        <div class="container">
+          <div class="footer-grid">
+            <div class="footer-brand">
+              <div class="footer-logo">
+                <div class="logo-icon"><i class="fas fa-shield-alt"></i></div>
+                <span class="logo-text">IPREVEN</span>
+              </div>
+              <p>Innovación y Prevención en Seguridad. Empresa líder en capacitación SSOMA y formación en trabajos de
+                alto riesgo.</p>
+              <div class="footer-social">
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+              </div>
+            </div>
+            <div class="footer-links-col">
+              <h4>Cursos Populares</h4>
+              <ul>
+                <li><a href="#" onclick="startCourse('altura')">Trabajo en Altura</a></li>
+                <li><a href="#" onclick="startCourse('espacios')">Espacios Confinados</a></li>
+                <li><a href="#" onclick="startCourse('electrico')">Riesgo Eléctrico</a></li>
+                <li><a href="#" onclick="navigateTo('courses')">Ver todos los cursos</a></li>
+              </ul>
+            </div>
+            <div class="footer-links-col">
+              <h4>Empresa</h4>
+              <ul>
+                <li><a href="#">Sobre Nosotros</a></li>
+                <li><a href="#">Política de Privacidad</a></li>
+                <li><a href="#">Términos y Condiciones</a></li>
+                <li><a href="#">Política de Reembolso</a></li>
+              </ul>
+            </div>
+            <div class="footer-contact">
+              <h4>Contacto</h4>
+              <div class="footer-contact-item">
+                <i class="fas fa-envelope"></i>
+                <span>contacto@ipreven.com</span>
+              </div>
+              <div class="footer-contact-item">
+                <i class="fas fa-phone-alt"></i>
+                <span>+51 999 888 777</span>
+              </div>
+              <div class="footer-contact-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Lima, Perú</span>
+              </div>
+            </div>
+          </div>
+          <div class="footer-bottom">
+            <p>&copy; 2026 IPREVEN. Todos los derechos reservados. Innovación y Prevención en Seguridad.</p>
+          </div>
+        </div>
+      </footer>
+    </section>
+
+    <!-- ============ COURSES CATALOG VIEW ============ -->
+    <section id="view-courses" class="view">
+      <div class="page-header">
+        <div class="container">
+          <div class="breadcrumb">
+            <a href="#" onclick="navigateTo('home')"><i class="fas fa-home"></i> Inicio</a>
+            <i class="fas fa-chevron-right"></i>
+            <span>Catálogo de Cursos</span>
+          </div>
+          <h1 class="page-title">Catálogo de <span class="text-gradient">Cursos SSOMA</span></h1>
+          <p class="page-subtitle">Selecciona un curso para comenzar tu capacitación. Todos los cursos incluyen
+            contenido interactivo, evaluación y certificación.</p>
+        </div>
+      </div>
+      <div class="container courses-container">
+        <div class="courses-filter">
+          <button class="filter-btn active" onclick="filterCourses('all', this)">Todos</button>
+          <button class="filter-btn" onclick="filterCourses('alto-riesgo', this)">Alto Riesgo</button>
+          <button class="filter-btn" onclick="filterCourses('ssoma', this)">SSOMA</button>
+          <button class="filter-btn" onclick="filterCourses('emergencias', this)">Emergencias</button>
+        </div>
+        <div class="courses-grid" id="coursesGrid">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COURSE STUDY VIEW ============ -->
+    <section id="view-course" class="view">
+      <div class="course-study-header">
+        <div class="container">
+          <div class="breadcrumb">
+            <a href="#" onclick="navigateTo('home')"><i class="fas fa-home"></i> Inicio</a>
+            <i class="fas fa-chevron-right"></i>
+            <a href="#" onclick="navigateTo('courses')">Cursos</a>
+            <i class="fas fa-chevron-right"></i>
+            <span id="courseTitle">Curso</span>
+          </div>
+        </div>
+      </div>
+      <div class="course-progress-bar">
+        <div class="course-progress-fill" id="courseProgressBar" style="width: 0%"></div>
+      </div>
+      <div class="course-progress-info container">
+        <span id="courseProgressText">Diapositiva 1 de 8</span>
+        <span id="courseProgressPercent">0%</span>
+      </div>
+      <div class="container">
+        <div class="slide-container" id="slideContainer">
+          <!-- Slides populated by JS -->
+        </div>
+        <div class="slide-controls">
+          <button class="btn btn-secondary" id="btnPrev" onclick="prevSlide()" disabled>
+            <i class="fas fa-arrow-left"></i> Anterior
+          </button>
+          <span class="slide-counter" id="slideCounter">1 / 8</span>
+          <button class="btn btn-primary" id="btnNext" onclick="nextSlide()">
+            Siguiente <i class="fas fa-arrow-right"></i>
+          </button>
+          <button class="btn btn-success" id="btnExam" onclick="navigateTo('exam')" style="display: none;">
+            <i class="fas fa-clipboard-check"></i> Ir al Examen
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXAM VIEW ============ -->
+    <section id="view-exam" class="view">
+      <div class="page-header">
+        <div class="container">
+          <div class="breadcrumb">
+            <a href="#" onclick="navigateTo('home')"><i class="fas fa-home"></i> Inicio</a>
+            <i class="fas fa-chevron-right"></i>
+            <a href="#" onclick="navigateTo('courses')">Cursos</a>
+            <i class="fas fa-chevron-right"></i>
+            <span id="examCourseTitle">Evaluación</span>
+          </div>
+          <h1 class="page-title">Evaluación del <span class="text-gradient">Curso</span></h1>
+        </div>
+      </div>
+      <div class="container">
+        <!-- USER DATA FORM -->
+        <div class="exam-section" id="userDataForm">
+          <div class="form-card">
+            <div class="form-card-header">
+              <div class="form-card-icon"><i class="fas fa-user-edit"></i></div>
+              <div>
+                <h2>Datos del Participante</h2>
+                <p>Completa tus datos para generar tu certificado. Todos los campos son obligatorios.</p>
+              </div>
+            </div>
+            <form id="participantForm" onsubmit="startExam(event)">
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="fullName"><i class="fas fa-user"></i> Nombre Completo</label>
+                                    <input type="text" id="fullName" required placeholder="Ej: Juan Carlos Pérez López" minlength="5">
+                                </div>
+                                <div class="form-group">
+                                    <label for="docId"><i class="fas fa-id-card"></i> DNI</label>
+                                    <input type="text" id="docId" required placeholder="Ej: 72345678" minlength="6">
+                                </div>
+                                <div class="form-group">
+                                    <label for="email"><i class="fas fa-envelope"></i> Correo Electrónico</label>
+                                    <input type="email" id="email" required placeholder="Ej: correo@ejemplo.com">
+                                </div>
+                                <div class="form-group">
+                                    <label for="company"><i class="fas fa-building"></i> Empresa</label>
+                                    <input type="text" id="company" required placeholder="Ej: Minera del Sur SAC">
+                                </div>
+                                <div class="form-group">
+                                    <label for="position"><i class="fas fa-briefcase"></i> Cargo</label>
+                                    <input type="text" id="position" required placeholder="Ej: Supervisor de Seguridad">
+                                </div>
+                            </div>
+              <button type="submit" class="btn btn-primary btn-lg btn-full">
+                <i class="fas fa-play-circle"></i> Iniciar Evaluación
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <!-- EXAM QUESTIONS -->
+        <div class="exam-section" id="examQuestions" style="display: none;">
+          <div class="exam-card">
+            <div class="exam-header">
+              <h2 id="examTitle">Evaluación</h2>
+              <div class="exam-timer">
+                <i class="fas fa-clock"></i> <span id="examTimer">20:00</span>
+              </div>
+            </div>
+            <div class="exam-progress">
+              <div class="exam-progress-bar" id="examProgressBar" style="width: 0%"></div>
+            </div>
+            <div id="questionsContainer">
+              <!-- Questions generated by JS -->
+            </div>
+            <button class="btn btn-success btn-lg btn-full" id="btnSubmitExam" onclick="submitExam()">
+              <i class="fas fa-paper-plane"></i> Enviar Examen
+            </button>
+          </div>
+        </div>
+
+        <!-- EXAM RESULTS -->
+        <div class="exam-section" id="examResults" style="display: none;">
+          <div class="results-card">
+            <div class="results-icon" id="resultsIcon">
+              <!-- Icon set by JS -->
+            </div>
+            <h2 id="resultsTitle">Resultado</h2>
+            <div class="results-score">
+              <div class="score-circle" id="scoreCircle">
+                <svg viewBox="0 0 120 120">
+                  <circle cx="60" cy="60" r="54" stroke="#1e293b" stroke-width="8" fill="none" />
+                  <circle cx="60" cy="60" r="54" stroke="currentColor" stroke-width="8" fill="none"
+                    stroke-dasharray="339.292" stroke-dashoffset="339.292" id="scoreArc" stroke-linecap="round"
+                    transform="rotate(-90 60 60)" />
+                </svg>
+                <span class="score-value" id="scoreValue">0</span>
+              </div>
+            </div>
+            <div class="results-details">
+              <div class="result-detail">
+                <i class="fas fa-check-circle"></i>
+                <span>Respuestas correctas: <strong id="correctCount">0</strong></span>
+              </div>
+              <div class="result-detail">
+                <i class="fas fa-times-circle"></i>
+                <span>Respuestas incorrectas: <strong id="incorrectCount">0</strong></span>
+              </div>
+              <div class="result-detail">
+                <i class="fas fa-percentage"></i>
+                <span>Puntaje: <strong id="scorePercent">0%</strong></span>
+              </div>
+            </div>
+            <p class="results-message" id="resultsMessage"></p>
+            <div class="results-actions" id="resultsActions">
+              <!-- Buttons set by JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+    <!-- ===================== PAYMENT MODAL (PayPal) ===================== -->
+    <div class="modal-overlay" id="paymentModal">
+        <div class="modal">
+            <button class="modal-close" onclick="closePaymentModal()"><i class="fas fa-times"></i></button>
+            <div class="modal-header">
+                <div class="modal-icon"><i class="fas fa-lock"></i></div>
+                <h2>Pago Seguro</h2>
+                <p>Complete el pago para descargar su certificado digital</p>
+            </div>
+            <div class="modal-body">
+                <div class="payment-summary">
+                    <div class="payment-item">
+                        <span>Certificado Digital - <span id="paymentCourseName">Curso</span></span>
+                        <strong>USD $9.90</strong>
+                    </div>
+                    <div class="payment-total">
+                        <span>Total a pagar</span>
+                        <strong>USD $9.90</strong>
+                    </div>
+                </div>
+                <div class="paypal-button-section">
+                    <h4><i class="fab fa-paypal"></i> Pagar con PayPal</h4>
+                    <div id="paypal-container"></div>
+                    <p class="paypal-loading-msg" id="paypalLoadingMsg"><i class="fas fa-spinner fa-spin"></i> Cargando botón de pago...</p>
+                </div>
+                <div class="payment-security">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>Pago seguro procesado por PayPal con encriptación SSL</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================== SUCCESS MODAL ===================== -->
+    <div class="modal-overlay" id="successModal">
+        <div class="modal modal-sm">
+            <div class="success-content">
+                <div class="success-checkmark">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <h3>¡Pago Exitoso!</h3>
+                <p>Tu certificado se está generando y se descargará automáticamente.</p>
+                <button class="btn btn-primary" onclick="closeSuccessModal()">Aceptar</button>
+            </div>
+        </div>
+    </div>
+
+  <!-- ===================== WHATSAPP BUTTON ===================== -->
+  <a href="https://wa.me/51999888777?text=Hola%20IPREVEN%2C%20deseo%20más%20información%20sobre%20sus%20cursos%20de%20capacitación%20SSOMA."
+    class="whatsapp-btn" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="whatsapp-tooltip">¿Necesitas ayuda?</span>
+  </a>
+
+  <!-- ===================== BACK TO TOP ===================== -->
+  <button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})"
+    aria-label="Volver arriba">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
